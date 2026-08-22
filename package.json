@@ -1,0 +1,16 @@
+{
+  "name": "automation-assignment",
+  "version": "1.0.0",
+  "description": "Intern automation assignment - UC1 (UI form upload) and UC2 (API process creation) for Automation Anywhere Community Edition",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:uc1": "npx playwright test tests/uc1-ui-form-upload.spec.ts",
+    "test:uc2": "npx playwright test tests/uc2-api-process-creation.spec.ts",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.5.0"
+  }
+}

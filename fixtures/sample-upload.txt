@@ -1,0 +1,2 @@
+This is a sample file used by the UC1 Playwright test to exercise the
+"Select a file" upload control on the AutomationTestForm.
